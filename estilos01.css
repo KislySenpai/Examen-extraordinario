@@ -1,0 +1,999 @@
+body {
+    background-color: #f0f0f0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 16px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px auto;
+}
+
+a {
+    display: block;
+    width: 100px;
+    font-family: Verdana, Tahoma, sans-serif;
+    font-weight: normal;
+    font-size: 12px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px 50px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #111111;
+}
+
+.huevito {
+  display: flex;
+  width: fit-content;
+  animation: palpitar 2s linear infinite;
+}
+
+.huevito > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.huevito > div > div {
+  width: 20px;
+  height: 20px;
+}
+
+.huevito .C2 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C2 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C2 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C2 .R12 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C3 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C3 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C3 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C3 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C3 .R11 { background-color: rgb(109, 209, 95); }
+.huevito .C3 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C3 .R13 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C3 .R14 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C4 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C4 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C4 .R7 { background-color: rgb(109, 209, 95); }
+.huevito .C4 .R8 { background-color: rgb(109, 209, 95); }
+.huevito .C4 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C4 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C4 .R11 { background-color: rgb(109, 209, 95); }
+.huevito .C4 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C4 .R13 { background-color: rgb(109, 209, 95); }
+.huevito .C4 .R14 { background-color: rgb(109, 209, 95); }
+.huevito .C4 .R15 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C5 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C5 .R5 { background-color: rgb(109, 209, 95); }
+.huevito .C5 .R6 { background-color: rgb(109, 209, 95); }
+.huevito .C5 .R7 { background-color: rgb(109, 209, 95); }
+.huevito .C5 .R8 { background-color: rgb(109, 209, 95); }
+.huevito .C5 .R9 { background-color: rgba(253, 254, 254, 1); }
+.huevito .C5 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C5 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C5 .R12 { background-color: rgba(253, 254, 252, 1); }
+.huevito .C5 .R13 { background-color: rgb(109, 209, 95); }
+.huevito .C5 .R14 { background-color: rgb(109, 209, 95); }
+.huevito .C5 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C5 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C6 .R4 { background-color: rgba(252, 253, 253, 1); }
+.huevito .C6 .R5 { background-color: rgb(109, 209, 95); }
+.huevito .C6 .R6 { background-color: rgb(109, 209, 95); }
+.huevito .C6 .R7 { background-color: rgb(109, 209, 95); }
+.huevito .C6 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C6 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C6 .R10 { background-color: rgba(254, 254, 253, 1); }
+.huevito .C6 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C6 .R12 { background-color: rgba(254, 254, 253, 1); }
+.huevito .C6 .R13 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C6 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C6 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C6 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C7 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C7 .R3 { background-color: rgba(251, 251, 251, 1); }
+.huevito .C7 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C7 .R5 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C7 .R6 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C7 .R7 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C7 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C7 .R9 { background-color: rgba(254, 254, 253, 1); }
+.huevito .C7 .R10 { background-color: rgb(109, 209, 95); }
+.huevito .C7 .R11 { background-color: rgb(109, 209, 95); }
+.huevito .C7 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C7 .R13 { background-color: rgba(252, 254, 252, 1); }
+.huevito .C7 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C7 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C7 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C8 .R2 { background-color: rgba(4, 4, 4, 1); }
+.huevito .C8 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito .C8 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R9 { background-color: rgb(109, 209, 95); }
+.huevito .C8 .R10 { background-color: rgb(109, 209, 95); }
+.huevito .C8 .R11 { background-color: rgb(109, 209, 95); }
+.huevito .C8 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C8 .R13 { background-color: rgb(109, 209, 95); }
+.huevito .C8 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C9 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C9 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito .C9 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R9 { background-color: rgb(109, 209, 95); }
+.huevito .C9 .R10 { background-color: rgb(109, 209, 95); }
+.huevito .C9 .R11 { background-color: rgb(109, 209, 95); }
+.huevito .C9 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C9 .R13 { background-color: rgb(109, 209, 95); }
+.huevito .C9 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C10 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C10 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito .C10 .R4 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R5 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R6 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R7 { background-color: rgba(253, 254, 252, 1); }
+.huevito .C10 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C10 .R9 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R10 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R11 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R13 { background-color: rgb(109, 209, 95); }
+.huevito .C10 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C10 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C10 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C11 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C11 .R4 { background-color: rgb(109, 209, 95); }
+.huevito .C11 .R5 { background-color: rgb(109, 209, 95); }
+.huevito .C11 .R6 { background-color: rgb(109, 209, 95); }
+.huevito .C11 .R7 { background-color: rgb(109, 209, 95); }
+.huevito .C11 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C11 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C11 .R10 { background-color: rgb(109, 209, 95); }
+.huevito .C11 .R11 { background-color: rgb(109, 209, 95); }
+.huevito .C11 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C11 .R13 { background-color: rgba(252, 254, 251, 1); }
+.huevito .C11 .R14 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C11 .R15 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C11 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito .C12 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C12 .R5 { background-color: rgb(109, 209, 95); }
+.huevito .C12 .R6 { background-color: rgb(109, 209, 95); }
+.huevito .C12 .R7 { background-color: rgb(109, 209, 95); }
+.huevito .C12 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C12 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C12 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C12 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C12 .R12 { background-color: rgba(253, 254, 253, 1); }
+.huevito .C12 .R13 { background-color: rgb(109, 209, 95); }
+.huevito .C12 .R14 { background-color: rgb(109, 209, 95); }
+.huevito .C12 .R15 { background-color: rgb(109, 209, 95); }
+.huevito .C12 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C13 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C13 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C13 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C13 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C13 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C13 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C13 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C13 .R13 { background-color: rgb(109, 209, 95); }
+.huevito .C13 .R14 { background-color: rgb(109, 209, 95); }
+.huevito .C13 .R15 { background-color: rgba(1, 1, 1, 1); }
+.huevito .C14 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C14 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C14 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C14 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C14 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito .C14 .R12 { background-color: rgb(109, 209, 95); }
+.huevito .C14 .R13 { background-color: rgba(0, 1, 0, 1); }
+.huevito .C14 .R14 { background-color: rgba(1, 0, 1, 1); }
+.huevito .C15 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C15 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C15 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito .C15 .R12 { background-color: rgba(0, 0, 0, 1); }
+
+
+.huevito_01 {
+  display: flex;
+  width: fit-content;
+  animation: rotar 2s infinite alternate;
+}
+
+.huevito_01 > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.huevito_01 > div > div {
+  width: 20px;
+  height: 20px;
+}
+
+.huevito_01 .C2 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C2 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C2 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C2 .R12 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C3 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C3 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C3 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C3 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C3 .R11 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C3 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C3 .R13 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C3 .R14 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C4 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C4 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C4 .R7 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C4 .R8 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C4 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C4 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C4 .R11 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C4 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C4 .R13 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C4 .R14 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C4 .R15 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C5 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C5 .R5 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C5 .R6 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C5 .R7 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C5 .R8 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C5 .R9 { background-color: rgba(253, 254, 254, 1); }
+.huevito_01 .C5 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C5 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C5 .R12 { background-color: rgba(253, 254, 252, 1); }
+.huevito_01 .C5 .R13 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C5 .R14 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C5 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C5 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C6 .R4 { background-color: rgba(252, 253, 253, 1); }
+.huevito_01 .C6 .R5 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C6 .R6 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C6 .R7 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C6 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C6 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C6 .R10 { background-color: rgba(254, 254, 253, 1); }
+.huevito_01 .C6 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C6 .R12 { background-color: rgba(254, 254, 253, 1); }
+.huevito_01 .C6 .R13 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C6 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C6 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C6 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C7 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C7 .R3 { background-color: rgba(251, 251, 251, 1); }
+.huevito_01 .C7 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C7 .R5 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C7 .R6 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C7 .R7 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C7 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C7 .R9 { background-color: rgba(254, 254, 253, 1); }
+.huevito_01 .C7 .R10 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C7 .R11 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C7 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C7 .R13 { background-color: rgba(252, 254, 252, 1); }
+.huevito_01 .C7 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C7 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C7 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C8 .R2 { background-color: rgba(4, 4, 4, 1); }
+.huevito_01 .C8 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_01 .C8 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R9 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C8 .R10 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C8 .R11 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C8 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C8 .R13 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C8 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C9 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C9 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_01 .C9 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R9 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C9 .R10 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C9 .R11 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C9 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C9 .R13 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C9 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C10 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C10 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_01 .C10 .R4 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R5 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R6 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R7 { background-color: rgba(253, 254, 252, 1); }
+.huevito_01 .C10 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C10 .R9 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R10 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R11 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R13 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C10 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C10 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C10 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C11 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C11 .R4 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C11 .R5 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C11 .R6 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C11 .R7 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C11 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C11 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C11 .R10 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C11 .R11 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C11 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C11 .R13 { background-color: rgba(252, 254, 251, 1); }
+.huevito_01 .C11 .R14 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C11 .R15 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C11 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_01 .C12 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C12 .R5 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C12 .R6 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C12 .R7 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C12 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C12 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C12 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C12 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C12 .R12 { background-color: rgba(253, 254, 253, 1); }
+.huevito_01 .C12 .R13 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C12 .R14 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C12 .R15 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C12 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_01 .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C13 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C13 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C13 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C13 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C13 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C13 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C13 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C13 .R13 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C13 .R14 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C13 .R15 { background-color: rgba(1, 1, 1, 1); }
+.huevito_01 .C14 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C14 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C14 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C14 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C14 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_01 .C14 .R12 { background-color: rgb(201, 64, 64); }
+.huevito_01 .C14 .R13 { background-color: rgba(0, 1, 0, 1); }
+.huevito_01 .C14 .R14 { background-color: rgba(1, 0, 1, 1); }
+.huevito_01 .C15 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C15 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C15 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_01 .C15 .R12 { background-color: rgba(0, 0, 0, 1); }
+
+
+.huevito_02 {
+  display: flex;
+  width: fit-content;
+  animation: opacidad 3s infinite alternate;
+}
+
+.huevito_02 > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.huevito_02 > div > div {
+  width: 20px;
+  height: 20px;
+}
+
+.huevito_02 .C2 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C2 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C2 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C2 .R12 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C3 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C3 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C3 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C3 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C3 .R11 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C3 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C3 .R13 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C3 .R14 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C4 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C4 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C4 .R7 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C4 .R8 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C4 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C4 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C4 .R11 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C4 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C4 .R13 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C4 .R14 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C4 .R15 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C5 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C5 .R5 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C5 .R6 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C5 .R7 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C5 .R8 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C5 .R9 { background-color: rgba(253, 254, 254, 1); }
+.huevito_02 .C5 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C5 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C5 .R12 { background-color: rgba(253, 254, 252, 1); }
+.huevito_02 .C5 .R13 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C5 .R14 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C5 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C5 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C6 .R4 { background-color: rgba(252, 253, 253, 1); }
+.huevito_02 .C6 .R5 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C6 .R6 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C6 .R7 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C6 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C6 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C6 .R10 { background-color: rgba(254, 254, 253, 1); }
+.huevito_02 .C6 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C6 .R12 { background-color: rgba(254, 254, 253, 1); }
+.huevito_02 .C6 .R13 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C6 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C6 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C6 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C7 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C7 .R3 { background-color: rgba(251, 251, 251, 1); }
+.huevito_02 .C7 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C7 .R5 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C7 .R6 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C7 .R7 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C7 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C7 .R9 { background-color: rgba(254, 254, 253, 1); }
+.huevito_02 .C7 .R10 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C7 .R11 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C7 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C7 .R13 { background-color: rgba(252, 254, 252, 1); }
+.huevito_02 .C7 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C7 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C7 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C8 .R2 { background-color: rgba(4, 4, 4, 1); }
+.huevito_02 .C8 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_02 .C8 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R9 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C8 .R10 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C8 .R11 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C8 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C8 .R13 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C8 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C9 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C9 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_02 .C9 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R9 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C9 .R10 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C9 .R11 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C9 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C9 .R13 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C9 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C10 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C10 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_02 .C10 .R4 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R5 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R6 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R7 { background-color: rgba(253, 254, 252, 1); }
+.huevito_02 .C10 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C10 .R9 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R10 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R11 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R13 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C10 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C10 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C10 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C11 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C11 .R4 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C11 .R5 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C11 .R6 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C11 .R7 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C11 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C11 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C11 .R10 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C11 .R11 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C11 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C11 .R13 { background-color: rgba(252, 254, 251, 1); }
+.huevito_02 .C11 .R14 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C11 .R15 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C11 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_02 .C12 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C12 .R5 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C12 .R6 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C12 .R7 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C12 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C12 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C12 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C12 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C12 .R12 { background-color: rgba(253, 254, 253, 1); }
+.huevito_02 .C12 .R13 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C12 .R14 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C12 .R15 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C12 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_02 .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C13 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C13 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C13 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C13 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C13 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C13 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C13 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C13 .R13 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C13 .R14 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C13 .R15 { background-color: rgba(1, 1, 1, 1); }
+.huevito_02 .C14 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C14 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C14 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C14 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C14 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_02 .C14 .R12 { background-color: rgb(240, 178, 44); }
+.huevito_02 .C14 .R13 { background-color: rgba(0, 1, 0, 1); }
+.huevito_02 .C14 .R14 { background-color: rgba(1, 0, 1, 1); }
+.huevito_02 .C15 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C15 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C15 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_02 .C15 .R12 { background-color: rgba(0, 0, 0, 1); }
+
+
+.huevito_03 {
+  display: flex;
+  width: fit-content;
+  animation: balanceo 2s linear infinite;
+}
+
+.huevito_03 > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.huevito_03 > div > div {
+  width: 20px;
+  height: 20px;
+}
+
+.huevito_03 .C2 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C2 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C2 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C2 .R12 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C3 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C3 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C3 .R9 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C3 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C3 .R11 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C3 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C3 .R13 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C3 .R14 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C4 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C4 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C4 .R7 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C4 .R8 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C4 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C4 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C4 .R11 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C4 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C4 .R13 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C4 .R14 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C4 .R15 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C5 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C5 .R5 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C5 .R6 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C5 .R7 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C5 .R8 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C5 .R9 { background-color: rgba(253, 254, 254, 1); }
+.huevito_03 .C5 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C5 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C5 .R12 { background-color: rgba(253, 254, 252, 1); }
+.huevito_03 .C5 .R13 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C5 .R14 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C5 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C5 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C6 .R4 { background-color: rgba(252, 253, 253, 1); }
+.huevito_03 .C6 .R5 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C6 .R6 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C6 .R7 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C6 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C6 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C6 .R10 { background-color: rgba(254, 254, 253, 1); }
+.huevito_03 .C6 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C6 .R12 { background-color: rgba(254, 254, 253, 1); }
+.huevito_03 .C6 .R13 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C6 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C6 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C6 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C7 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C7 .R3 { background-color: rgba(251, 251, 251, 1); }
+.huevito_03 .C7 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C7 .R5 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C7 .R6 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C7 .R7 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C7 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C7 .R9 { background-color: rgba(254, 254, 253, 1); }
+.huevito_03 .C7 .R10 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C7 .R11 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C7 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C7 .R13 { background-color: rgba(252, 254, 252, 1); }
+.huevito_03 .C7 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C7 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C7 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C8 .R2 { background-color: rgba(4, 4, 4, 1); }
+.huevito_03 .C8 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_03 .C8 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R9 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C8 .R10 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C8 .R11 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C8 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C8 .R13 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C8 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C9 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C9 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_03 .C9 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R9 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C9 .R10 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C9 .R11 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C9 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C9 .R13 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C9 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C10 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C10 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_03 .C10 .R4 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R5 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R6 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R7 { background-color: rgba(253, 254, 252, 1); }
+.huevito_03 .C10 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C10 .R9 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R10 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R11 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R13 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C10 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C10 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C10 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C11 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C11 .R4 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C11 .R5 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C11 .R6 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C11 .R7 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C11 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C11 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C11 .R10 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C11 .R11 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C11 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C11 .R13 { background-color: rgba(252, 254, 251, 1); }
+.huevito_03 .C11 .R14 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C11 .R15 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C11 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_03 .C12 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C12 .R5 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C12 .R6 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C12 .R7 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C12 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C12 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C12 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C12 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C12 .R12 { background-color: rgba(253, 254, 253, 1); }
+.huevito_03 .C12 .R13 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C12 .R14 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C12 .R15 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C12 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_03 .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C13 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C13 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C13 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C13 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C13 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C13 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C13 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C13 .R13 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C13 .R14 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C13 .R15 { background-color: rgba(1, 1, 1, 1); }
+.huevito_03 .C14 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C14 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C14 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C14 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C14 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_03 .C14 .R12 { background-color: rgb(240, 223, 135); }
+.huevito_03 .C14 .R13 { background-color: rgba(0, 1, 0, 1); }
+.huevito_03 .C14 .R14 { background-color: rgba(1, 0, 1, 1); }
+.huevito_03 .C15 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C15 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C15 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_03 .C15 .R12 { background-color: rgba(0, 0, 0, 1); }
+
+
+.huevito_04 {
+  display: flex;
+  width: fit-content;
+  animation: escala 1s infinite alternate;
+}
+
+.huevito_04 > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.huevito_04 > div > div {
+  width: 20px;
+  height: 20px;
+}
+
+.huevito_04 .C2 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C2 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C2 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C2 .R12 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C3 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C3 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C3 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C3 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C3 .R11 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C3 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C3 .R13 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C3 .R14 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C4 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C4 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C4 .R7 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C4 .R8 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C4 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C4 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C4 .R11 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C4 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C4 .R13 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C4 .R14 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C4 .R15 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C5 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C5 .R5 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C5 .R6 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C5 .R7 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C5 .R8 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C5 .R9 { background-color: rgba(253, 254, 254, 1); }
+.huevito_04 .C5 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C5 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C5 .R12 { background-color: rgba(253, 254, 252, 1); }
+.huevito_04 .C5 .R13 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C5 .R14 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C5 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C5 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C6 .R4 { background-color: rgba(252, 253, 253, 1); }
+.huevito_04 .C6 .R5 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C6 .R6 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C6 .R7 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C6 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C6 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C6 .R10 { background-color: rgba(254, 254, 253, 1); }
+.huevito_04 .C6 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C6 .R12 { background-color: rgba(254, 254, 253, 1); }
+.huevito_04 .C6 .R13 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C6 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C6 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C6 .R16 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C7 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C7 .R3 { background-color: rgba(251, 251, 251, 1); }
+.huevito_04 .C7 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C7 .R5 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C7 .R6 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C7 .R7 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C7 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C7 .R9 { background-color: rgba(254, 254, 253, 1); }
+.huevito_04 .C7 .R10 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C7 .R11 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C7 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C7 .R13 { background-color: rgba(252, 254, 252, 1); }
+.huevito_04 .C7 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C7 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C7 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C8 .R2 { background-color: rgba(4, 4, 4, 1); }
+.huevito_04 .C8 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_04 .C8 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R9 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C8 .R10 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C8 .R11 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C8 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C8 .R13 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C8 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C9 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C9 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_04 .C9 .R4 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R5 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R6 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R9 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C9 .R10 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C9 .R11 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C9 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C9 .R13 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C9 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C10 .R2 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C10 .R3 { background-color: rgba(250, 250, 250, 1); }
+.huevito_04 .C10 .R4 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R5 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R6 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R7 { background-color: rgba(253, 254, 252, 1); }
+.huevito_04 .C10 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C10 .R9 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R10 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R11 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R13 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C10 .R14 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C10 .R15 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C10 .R16 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C11 .R3 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C11 .R4 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C11 .R5 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C11 .R6 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C11 .R7 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C11 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C11 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C11 .R10 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C11 .R11 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C11 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C11 .R13 { background-color: rgba(252, 254, 251, 1); }
+.huevito_04 .C11 .R14 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C11 .R15 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C11 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_04 .C12 .R4 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C12 .R5 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C12 .R6 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C12 .R7 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C12 .R8 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C12 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C12 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C12 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C12 .R12 { background-color: rgba(253, 254, 253, 1); }
+.huevito_04 .C12 .R13 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C12 .R14 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C12 .R15 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C12 .R16 { background-color: rgba(1, 1, 1, 1); }
+.huevito_04 .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C13 .R6 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C13 .R7 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C13 .R8 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C13 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C13 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C13 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C13 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C13 .R13 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C13 .R14 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C13 .R15 { background-color: rgba(1, 1, 1, 1); }
+.huevito_04 .C14 .R7 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C14 .R8 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C14 .R9 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C14 .R10 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C14 .R11 { background-color: rgba(254, 254, 254, 1); }
+.huevito_04 .C14 .R12 { background-color: rgb(96, 143, 227); }
+.huevito_04 .C14 .R13 { background-color: rgba(0, 1, 0, 1); }
+.huevito_04 .C14 .R14 { background-color: rgba(1, 0, 1, 1); }
+.huevito_04 .C15 .R9 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C15 .R10 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C15 .R11 { background-color: rgba(0, 0, 0, 1); }
+.huevito_04 .C15 .R12 { background-color: rgba(0, 0, 0, 1); }
+
+@keyframes balanceo {
+  0%, 100% {
+    transform: rotate(-15deg);
+  }
+  50% {
+    transform: rotate(15deg);
+  }
+}
+
+
+@keyframes escala {
+0% { transform: scale(0);}
+50% { transform: scale(1.2);}
+
+100% { transform: scale(1);}
+
+}
+
+@keyframes opacidad {
+     from { opacity: 0; }
+     to { opacity: 1; }
+   }
+
+
+@keyframes rotar {
+	from {
+		-webkit-transform: rotate(0deg);
+        transform: rotateY(0deg);
+	}
+  50%{
+		-webkit-transform: rotate(180deg);
+        transform: rotateY(180deg);
+	} 
+	to {
+		-webkit-transform: rotate(360deg);
+        transform: rotateY(360deg);
+		}
+}
+
+@keyframes palpitar {
+  0% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.2);
+  }
+  50% {
+    transform: scale(1);
+  }
+  75% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

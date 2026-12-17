@@ -1,0 +1,385 @@
+body {
+    background-color: #f0f0f0;
+    font-family: Verdana, sans-serif;
+    font-size: 16px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px;
+
+}
+
+.Mario {
+  display: flex;
+  width: fit-content;
+ animation: angulo 5s infinite alternate;
+}
+
+.Mario > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.Mario > div > div {
+  width: 10px; 
+  height: 10px;
+}
+
+.Mario .C1 .R6 { background-color: rgba(0, 0, 0, 0.965); }
+.Mario .C1 .R7 { background-color: rgba(0, 0, 0, 0.965); }
+.Mario .C1 .R11 { background-color: rgba(0, 0, 0, 0.965); }
+.Mario .C1 .R12 { background-color: rgba(0, 0, 0, 0.965); }
+.Mario .C2 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C2 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C2 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C2 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C2 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C2 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C2 .R11 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C2 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C2 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C2 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C3 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C3 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C3 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C3 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C3 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C3 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C3 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C3 .R10 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C3 .R11 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C3 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C3 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C3 .R14 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C3 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C3 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C4 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C4 .R3 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C4 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C4 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C4 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C4 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C4 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C4 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C4 .R10 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C4 .R11 { background-color: rgba(131, 147, 231, 1); }
+.Mario .C4 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C4 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C4 .R14 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C4 .R15 { background-color: rgba(127, 72, 45, 1); }
+.Mario .C4 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C5 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C5 .R3 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C5 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C5 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C5 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C5 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C5 .R8 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C5 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C5 .R10 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C5 .R11 { background-color: rgba(131, 147, 231, 1); }
+.Mario .C5 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C5 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C5 .R14 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C5 .R15 { background-color: rgba(127, 72, 45, 1); }
+.Mario .C5 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C6 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C6 .R3 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C6 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C6 .R5 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C6 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C6 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C6 .R8 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C6 .R9 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C6 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C6 .R11 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C6 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C6 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C6 .R14 { background-color: rgba(127, 72, 45, 1); }
+.Mario .C6 .R15 { background-color: rgba(127, 72, 45, 1); }
+.Mario .C6 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C7 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C7 .R3 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C7 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C7 .R5 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C7 .R6 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C7 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C7 .R8 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C7 .R9 { background-color: rgba(207, 110, 90, 1); }
+.Mario .C7 .R10 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C7 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C7 .R12 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C7 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C7 .R14 { background-color: rgba(195, 103, 43, 1); }
+.Mario .C7 .R15 { background-color: rgba(127, 72, 45, 1); }
+.Mario .C7 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C8 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C8 .R3 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C8 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C8 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C8 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C8 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C8 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C8 .R9 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C8 .R10 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C8 .R11 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C8 .R12 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C8 .R13 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C8 .R14 { background-color: rgba(195, 103, 43, 1); }
+.Mario .C8 .R15 { background-color: rgba(195, 103, 43, 1); }
+.Mario .C8 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C9 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C9 .R3 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C9 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C9 .R5 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C9 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C9 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C9 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C9 .R9 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C9 .R10 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C9 .R11 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C9 .R12 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C9 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario .C9 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C9 .R15 { background-color: rgba(244, 181, 52, 1); }
+.Mario .C9 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C10 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C10 .R3 { background-color: rgba(255, 0, 33, 1); }
+.Mario .C10 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C10 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C10 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C10 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C10 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C10 .R9 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C10 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C10 .R11 { background-color: rgba(36, 53, 141, 1); }
+.Mario .C10 .R12 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C10 .R13 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C10 .R14 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C10 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C10 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R2 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R3 { background-color: rgba(255, 0, 33, 1); }
+.Mario .C11 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C11 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C11 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C11 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R12 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C11 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C12 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C12 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C12 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C12 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C12 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C12 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C13 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C13 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C13 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario .C13 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario .C13 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario .C14 .R4 { background-color: rgba(0, 0, 0, 0.965); }
+.Mario .C14 .R6 { background-color: rgba(0, 0, 0, 0.965); }
+.Mario .C14 .R7 { background-color: rgba(0, 0, 0, 0.965); }
+
+
+.Mario2 {
+  display: flex;
+  width: fit-content;
+  animation: temblar 0.5s infinite;
+}
+
+.Mario2 > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.Mario2 > div > div {
+  width: 10px;
+  height: 10px;
+}
+
+.Mario2 .C2 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C2 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C2 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C2 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C3 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C3 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C3 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C3 .R8 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C3 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C3 .R11 { background-color: rgba(5, 6, 11, 1); }
+.Mario2 .C3 .R12 { background-color: rgba(4, 6, 24, 1); }
+.Mario2 .C3 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario2 .C3 .R14 { background-color: rgba(255, 255, 255, 1); }
+.Mario2 .C3 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C3 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C3 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C4 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C4 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C4 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C4 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C4 .R8 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C4 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C4 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C4 .R11 { background-color: rgba(135, 148, 202, 1); }
+.Mario2 .C4 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario2 .C4 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario2 .C4 .R14 { background-color: rgba(255, 255, 255, 1); }
+.Mario2 .C4 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C4 .R16 { background-color: rgba(107, 57, 22, 1); }
+.Mario2 .C4 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C5 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C5 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C5 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C5 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C5 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C5 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C5 .R9 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C5 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C5 .R11 { background-color: rgba(88, 101, 154, 1); }
+.Mario2 .C5 .R12 { background-color: rgba(135, 148, 202, 1); }
+.Mario2 .C5 .R13 { background-color: rgba(36, 53, 141, 1); }
+.Mario2 .C5 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C5 .R15 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C5 .R16 { background-color: rgba(107, 57, 22, 1); }
+.Mario2 .C5 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C6 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C6 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C6 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C6 .R6 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C6 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C6 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C6 .R9 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C6 .R10 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C6 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C6 .R12 { background-color: rgba(88, 101, 154, 1); }
+.Mario2 .C6 .R13 { background-color: rgba(36, 53, 141, 1); }
+.Mario2 .C6 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C6 .R15 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C6 .R16 { background-color: rgba(195, 103, 43, 1); }
+.Mario2 .C6 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C7 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C7 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C7 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C7 .R6 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C7 .R7 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C7 .R8 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C7 .R9 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C7 .R10 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C7 .R11 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C7 .R12 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C7 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C7 .R14 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C7 .R15 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C7 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C7 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C8 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C8 .R4 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C8 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C8 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C8 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C8 .R8 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C8 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C8 .R10 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C8 .R11 { background-color: rgba(36, 53, 141, 1); }
+.Mario2 .C8 .R12 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C8 .R13 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C8 .R14 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C8 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C8 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C8 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C9 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C9 .R4 { background-color: rgba(255, 0, 33, 1); }
+.Mario2 .C9 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C9 .R6 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C9 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C9 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C9 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C9 .R10 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C9 .R11 { background-color: rgba(88, 101, 154, 1); }
+.Mario2 .C9 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario2 .C9 .R13 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C9 .R14 { background-color: rgba(255, 255, 255, 1); }
+.Mario2 .C9 .R15 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C9 .R16 { background-color: rgba(107, 57, 22, 1); }
+.Mario2 .C9 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C10 .R3 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C10 .R4 { background-color: rgba(255, 0, 33, 1); }
+.Mario2 .C10 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C10 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C10 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C10 .R8 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C10 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C10 .R10 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C10 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C10 .R12 { background-color: rgba(88, 101, 154, 1); }
+.Mario2 .C10 .R13 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C10 .R14 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C10 .R15 { background-color: rgba(184, 19, 32, 1); }
+.Mario2 .C10 .R16 { background-color: rgba(195, 103, 43, 1); }
+.Mario2 .C10 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C11 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C11 .R8 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C11 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R10 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R11 { background-color: rgba(36, 53, 141, 1); }
+.Mario2 .C11 .R12 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R13 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C11 .R15 { background-color: rgba(195, 103, 43, 1); }
+.Mario2 .C11 .R16 { background-color: rgba(195, 103, 43, 1); }
+.Mario2 .C11 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R4 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R5 { background-color: rgba(191, 23, 32, 1); }
+.Mario2 .C12 .R6 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R7 { background-color: rgba(246, 154, 114, 1); }
+.Mario2 .C12 .R8 { background-color: rgba(206, 108, 89, 1); }
+.Mario2 .C12 .R9 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R11 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R12 { background-color: rgba(36, 53, 141, 1); }
+.Mario2 .C12 .R13 { background-color: rgba(255, 255, 255, 1); }
+.Mario2 .C12 .R14 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R15 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R16 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C12 .R17 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C13 .R5 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C13 .R7 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C13 .R8 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C13 .R12 { background-color: rgba(0, 0, 0, 1); }
+.Mario2 .C13 .R13 { background-color: rgba(0, 0, 0, 1); }
+
+@keyframes temblar {
+    0%, 100% { transform: translateX(0) scale(1.05); }
+    25% { transform: translateX(-5px) scale(1.05); }
+    75% { transform: translateX(5px) scale(1.05); }
+}
+
+@keyframes angulo {
+	0% {
+		transform: rotateY(0deg) rotateX(10deg);
+		animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+	}
+	25% {
+		transform: rotateY(20deg) rotateX(10deg);
+	}
+	50% {
+		transform: rotateY(0deg) rotateX(10deg);
+		animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+	}
+	75% {
+		transform: rotateY(-20deg) rotateX(10deg);
+	}
+	100% {
+		transform: rotateY(0deg) rotateX(10deg);
+	}
+}
